@@ -7,7 +7,7 @@ I enjoy building intelligent systems that combine **AI, Machine Learning, Automa
 
 
 ### 🎓 Merit Scholar at TIET
-### 🤖 Exploring AI, Agentic Systems & Machine Learning
+### 🤖 Exploring AI, Agentic Systems, Backend Development & Machine Learning
 ### 🚀 Interested in Product Development, AI Engineering & Data Analysis
 
 ---
@@ -58,12 +58,12 @@ I enjoy building intelligent systems that combine **AI, Machine Learning, Automa
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 Currently Exploring
 
+- Product Thinking & User Research
 - Agentic AI Systems
 - LLM Applications & RAG
-- Product Thinking & User Research
-- Full-Stack Development
+- Backend Development
 
 ---
 *"I enjoy building things at the intersection of technology and people — because great products aren't just engineered, they're understood."*
